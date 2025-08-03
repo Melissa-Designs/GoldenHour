@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" type="text/css" href="Stylesheet.css">
+  <script src="https://code.jquery.com/jquery-3.1.0.min.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoldenHour</title>
+
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $("#toLogin").click(function(event) {
+        event.preventDefault();
+        $("body").fadeOut(800, function(){
+          window.location.href = "login-page.html";
+        });
+      });
+    });
+  </script>
+</head>
+
+<body>
+    <section class="container-home">
+        <h1 class="login-title">Welkom bij</h1>
+        <h1 class="login-title-name">GoldenHour</h1>
+        <p style="text-align:center; margin-bottom: 20px;">Fijn dat je er bent. Klik hieronder om in te loggen en verder te gaan.</p>
+        <button id="toLogin" class="Login-Button-home">Ga naar Login</button>
+    </section>
+</body>
+</html>

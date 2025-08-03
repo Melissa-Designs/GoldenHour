@@ -1,0 +1,58 @@
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" type="text/css" href="Stylesheet.css">
+  <script src="https://code.jquery.com/jquery-3.1.0.min.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoldenHour-login</title>
+  
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $("#knop").click(function(event) {
+        event.preventDefault(); 
+        var naam = $("input[name='Username']").val();
+        window.alert(naam + " gaat nu inloggen");
+      });
+
+      // Kleine fade-in animatie bij laden
+      $(".container").hide().fadeIn(1000);
+    });
+  </script>
+</head>
+
+<body>
+    <form class="container">
+        <h1 class="site-logo">GoldenHour</h1>
+        <h1 class="login-title">Login</h1>
+        <section class="input-box">
+            <input type="text" name="Username" placeholder="Username">
+            <i class="bx bxs-user"></i>
+        </section>
+
+        <section class="input-box">
+            <input type="password" name="Password" placeholder="Password">
+            <i class="bx bxs-lock-alt"></i>
+        </section>
+        
+        <section class="remember-forgot-box">
+            <div class="remmember-me">
+                <input type="checkbox" name="Remember-me">
+                <label for="Remember-me"><h5>Onthoud mij</h5></label>
+            </div>
+            <a class="Forgot-password" href="#"><h5>Wachtwoord-vergeten</h5></a>
+        </section>
+
+        <button id="knop" class="Login-Button" type="submit">
+            Login
+        </button>
+
+        <a id="backHome" class="back-home-link" href="index.html">← Terug naar Home</a>
+
+        <h5 class="Dont-have-an-account">
+            Nog geen account?
+            <a href="#"><b>Registeer nu!</b></a>
+            <p>En wordt deel van de famillie!</p>
+        </h5>
+    </form>
+</body>
+</html>
